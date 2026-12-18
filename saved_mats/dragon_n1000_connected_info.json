@@ -1,0 +1,21 @@
+{
+  "n": 1000,
+  "graph": "symmetrized kNN, self-tuning Gaussian weights",
+  "k": 11,
+  "average_degree": 12.258,
+  "min_degree": 11,
+  "max_degree": 19,
+  "components": 1,
+  "zero_eigenvalues": 1,
+  "lambda_2": 0.024605276915768293,
+  "lambda_max": 10.124109992634683,
+  "min_effective_support_first160": 84.23045578675378,
+  "coherence": {
+    "40": 2.505092462027837,
+    "80": 2.1868634867868293,
+    "121": 2.9222998821301287
+  },
+  "sampling": "farthest point, start = vertex closest to centroid",
+  "source": "dragon.ply",
+  "source_vertices": 437645
+}
